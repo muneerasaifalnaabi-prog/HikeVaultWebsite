@@ -3,8 +3,17 @@
 Colors
 =======================*/
 :root{
-    --bodyBG:white;
-    --bodyFont :black;
+    --bodyBG: #f6f6f6;
+  --bodyFont: #2b3445;
+  --blue: #9fc5ef;
+  --blue-button: #1976d2;
+  --red-button: #e41d43;
+
+  --icons: #40464d;
+
+  --footer-bg: #212529;
+
+  --white: #fff;
 }
 
 .dark{
