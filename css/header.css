@@ -3,7 +3,7 @@ header.flex {
   padding-inline: 10%;
   padding-top: 1.2rem;
 
-  & .fa-solid {
+  & .links .fa-solid {
     margin-inline: 0.5rem;
   }
 
