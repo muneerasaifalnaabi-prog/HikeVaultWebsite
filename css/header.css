@@ -17,4 +17,13 @@ header.flex {
         font-weight: 500;
         
 }
+
+&  .sign-in:hover,
+    & .register:hover{
+        background-color: var(--bodyFont);
+        color: var(--blue);
+
+        
+        
+}
 }
