@@ -36,6 +36,10 @@ section.content {
     font-size: 1.7rem;
   }
 
+  & .men {
+    margin-top: 0.7rem;
+    font-weight: bold;
+  }
 
   & .sale {
     margin-block: 0.5rem;
@@ -138,5 +142,9 @@ main section.products.flex{
   & .fa-solid {
     color: white;
   }
+
+}
+main{
+margin-top: 80px;
 
 }
