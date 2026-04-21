@@ -37,13 +37,20 @@ header.flex {
     border-radius: 55px;
 
    }
+   & .cart .fa-solid {
+    color: var(--blue);
+  }
    & .product-number{
     position:absolute;
     background-color: rgb(233, 77, 77);
-    height: 55px;
-    width: 55px;
+    height: 22px;
+    width: 22px;
     color: #fff;
-    border-radius: 50px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
 
 
    }
