@@ -104,3 +104,6 @@ HTML element
     margin-left: 2rem;
     list-style: none;
  }
+ .fa-solid{
+    color: var(--icons);
+ }
