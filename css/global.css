@@ -91,6 +91,7 @@ HTML element
  a,button{
     all: unset;
     display: inline-block;
+    transition: 0.2s;
  }
 
  button:active,a:active{
