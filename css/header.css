@@ -7,8 +7,9 @@ header.flex {
         margin-inline: 1rem;
 
     }
-    &  .sign-in,.register{
-        border: 1px solid black;
+    &  .sign-in,
+    & .register{
+        border: 1px solid var(--bodyFont);
         padding: 0.44rem 1rem;
         border-radius: 55px;
 
