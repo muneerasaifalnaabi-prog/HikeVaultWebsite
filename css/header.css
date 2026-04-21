@@ -54,6 +54,8 @@ header.flex {
     justify-content: center;
   }
 }
+
+
 @media (width < 600px) {
   header.flex {
     justify-content: center;
